@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Praise Martin Gondwe 👋
 
-<!--
-**kanypraise66-dot/kanypraise66-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computing student at the University of Malawi. I build data pipelines,
+machine learning and deep learning models, and Flask applications, and I work
+with geospatial (GIS) data.
 
-Here are some ideas to get you started:
+## Skills
+- **Languages:** Python, C++
+- **Data:** data pipelines, GIS
+- **Machine learning:** ML and deep learning models
+- **Web:** Flask
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Open to internships: [Kanypraise66@gmail.com]
